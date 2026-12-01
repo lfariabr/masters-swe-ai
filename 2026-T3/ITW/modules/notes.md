@@ -883,8 +883,6 @@ Post your answers to the discussion forum. Please read the posts of your colleag
 ---
 
 
-```bash
---- PLACEHOLDER:
 ## Module 11 - Job Readiness Skills for IT Professionals
 
 ### TLDR
@@ -936,6 +934,62 @@ As part of this learning activity, please browse through the webpage and list 10
 
 ---
 
+## Module 12 - Future of the IT Industry
+
+### TLDR
+Module 12 asks where IT is heading and warns that experts usually get it wrong. Its sources agree on one habit: build for change, start from the user, and test small.
+- **Trends are not facts.** From the telephone to the iPhone, industry leaders misjudged what people would want, what was possible and how big markets would be (Pestov, 2017).
+- **AI displaces and amplifies.** Routine tasks, blue- and white-collar, go first; strategy, creativity and care get stronger with AI. Data is power, which favours the biggest companies, and the main risk is misuse, starting with autonomous weapons (Bloomberg Markets and Finance, 2021).
+- **Google's three principles:** focus on the user, give people freedom to innovate, and think 10x; many products began as pet projects with a sponsor (Google Cloud, 2020).
+- **Entrepreneurship** is the activity: a quiz, then 200 words on whether the result fits.
+
+Notes: [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md) · one-pager: [module12_one-pager.md](module-12-future-of-the-it-industry/module12_one-pager.md).
+
+### Introduction
+In the previous module, you had seen how the IT industry has evolved in the past decades; however this is not the end of an IT revolution. There are a lot of revolutions that are happening now and in coming decade, the IT industry may not look exactly the same as it does currently. If we look back in history, we will find a lot of examples where experts have gone wrong in predicting the future. Here are some examples:
+
+1981: "No one will need more than 637KB of memory for a personal computer. 640KB should be enough for anybody." - Bill Gates, co-founder and chairman of Microsoft, referring to the computer memory size. Now, we are talking in terra bytes.
+
+1957: "I have traveled the length and breadth of this country and talked with the best people, and I can assure you that data processing is a fad that won't last out the year." - Editor of Prentice Hall business books. Now, almost every device in the world is processing data. (Pestov, 2017)
+
+From these popular quotations, we can see that even the experts can be wrong. The main purpose of this module is to think like a futuristic person as we explore what the future going to look like. Moreover, we will also look into the role of robots and automation in changing the nature of work.
+
+- APA Reference: Pestov, I. (2017, January 15). *The absolute worst technology predictions of the past 150 years*. freeCodeCamp.
+
+> *Status: ✅ Read + Reviewed: [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md)*
+
+### Resources
+
+> Source corrections, checked against the saved sources: see the top of [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md).
+
+#### 1. Risks posed by Artificial Intelligence
+- APA Reference: Bloomberg Markets and Finance. (2021, November 25). *Artificial Intelligence expert Kai-Fu Lee on Leaders with Lacqua* [Video]. YouTube. (The module's reference reads "Kai-Fu on leaders with Lacqua".)
+
+> *Status: ✅ Watched + Reviewed: [transcript](module-12-future-of-the-it-industry/r1_bloomberg-kai-fu-lee-leaders-with-lacqua_transcript.md), summary in [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md)*
+
+#### 2. The Fourth Industrial Revolution
+- APA Reference: Torrens University Australia. (2021, November 12). *Together for Good/The Fourth Industrial Revolution book launch* [Video]. YouTube.
+
+> *Status: 🕐 To-Do: about 1 hour; no transcript saved*
+
+#### 3. Google's Principles of Innovation
+- APA Reference: Google Cloud. (2020, August 18). *Google's principles of innovation: How we create, launch, and iterate* [Video]. YouTube.
+
+> *Status: ✅ Watched + Reviewed: [transcript](module-12-future-of-the-it-industry/r3_google-principles-of-innovation_transcript.md), summary in [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md)*
+
+### Learning Activities
+
+#### 1. Learning Activity 1: Discussion Forum - Are You an Entrepreneur?
+- APA Reference: Interact. (2022). *Do you have what it takes to start your own business?* https://www.tryinteract.com/quiz/do-you-have-what-it-takes-to-start-your-own-business/
+
+Instead of finding jobs, nowadays there has been an increased interest in becoming an entrepreneur and we can see a lot of successful examples in the near future. This is a fun learning activity where you will take an online quiz on being an entrepreneur. After finishing the quiz, write a 200-word response on whether you agree with your results or not and post your answer in the Module 12 discussion forum. Pick at least one of your peers' posts and provide constructive feedback on their impression of their results.
+
+> *Status: 🔥 Draft: [activity01 draft](module-12-future-of-the-it-industry/activity01_are-you-an-entrepreneur_draft.md)*
+
+---
+
+```bash
+--- PLACEHOLDER:
 ## Module X - ...
 ### TLDR
 ### Introduction
