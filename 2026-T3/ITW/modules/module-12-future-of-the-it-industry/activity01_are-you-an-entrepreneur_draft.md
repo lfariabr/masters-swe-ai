@@ -1,20 +1,20 @@
 # Module 12 · Activity 1 - Are you an entrepreneur? (draft)
 
-**Status:** 🔥 draft. Luis takes the quiz, fills the two brackets, edits to his voice and posts it; then gives feedback on one peer's post. Target: 200 words (the body below is about 200 with the brackets filled).
+**Status:** 🔥 ready to post. Quiz taken by Luis on 1 Dec 2026; result filled in. Edit to your voice, post, then give feedback on one peer's post. Target: 200 words.
 
 **Quiz:** Interact. (2022). *Do you have what it takes to start your own business?* https://www.tryinteract.com/quiz/do-you-have-what-it-takes-to-start-your-own-business/
 
 ---
 
-My result: **[the quiz's result, in its own words]**.
+My result: **"sitting pretty"**, someone who has sorted out nearly everything a startup needs.
 
-I [agree / partly agree] with it. [One line: the part of the result that fits.]
+I partly agree. I do like starting things and seeing them through. But I read the result with care, for two reasons. First, the quiz is a lead magnet: its result page ends by selling a coaching channel, a blog and a workshop, so a flattering result is part of the design. Second, it measures whether I would start a company.
 
-The part I would push back on is the idea that an entrepreneur has to start a company. This term my placement worked more like intrapreneurship: building something new inside an organisation that already exists. I took a reporting job the school ran by hand twice a year, rebuilt it as a repeatable pipeline, and turned it into a staff screen. This week I am presenting it to the Director of ICT and the data team lead as a six-month project.
+This term my placement worked more like intrapreneurship: building something new inside an organisation. I took a reporting job the school ran by hand twice a year, rebuilt it as a repeatable pipeline, and turned it into a staff screen. This week I present it to the Director of ICT and the data team lead as a six-month project.
 
-That path used the skills an entrepreneur needs: spotting a problem nobody owned, starting small with one user, and finding backers before asking for time. Google calls the last step finding five people in the business to support an idea (Google Cloud, 2020). It did not need the appetite for financial risk that a quiz like this measures.
+Of the quiz's three tips, networking is the one that fit. Google describes it as finding five people in the business to back an idea (Google Cloud, 2020). Social media content and a brand belong to a business I am not running.
 
-So the quiz measures whether I would start a business. For me, the better question is whether I would start something.
+So for me the better question is whether I would start something, inside a company or my own.
 
 **Question for you:** did your result change how you see your next role?
 
