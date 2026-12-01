@@ -9,14 +9,14 @@
 | 1 | Read & summarise the module text: experts get the future wrong | ✅ |
 | 2 | Read & summarise: the worst technology predictions (Pestov, 2017) | ✅ |
 | 3 | Watch & summarise: Kai-Fu Lee on the opportunities and risks of AI (Bloomberg, 2021) | ✅ |
-| 4 | Watch: The Fourth Industrial Revolution book launch (Torrens University Australia, 2021), about 1 hour | 🕐 no transcript saved; not summarised |
+| 4 | Watch & summarise: The Fourth Industrial Revolution book launch (Torrens University Australia, 2021), about 1 hour | ✅ |
 | 5 | Watch & summarise: Google's principles of innovation (Google Cloud, 2020) | ✅ |
 | 6 | Activity 1: the entrepreneur quiz, a 200-word post, plus feedback on one peer's post | 🔥 draft; needs Luis's quiz result |
 
 > Source corrections against the module text, checked against the saved sources (1 Dec 2026):
 > - Introduction: the module quotes Bill Gates (1981) as "640KB **should** be enough". Pestov (2017) has "640KB **ought to** be enough". Gates has said he never said it, so it works as an example of a famous prediction, not as a verified quote.
 > - Resource 1: the module's reference reads "Kai-Fu on leaders with Lacqua". The speaker is **Kai-Fu Lee**, interviewed by Francine Lacqua.
-> - Transcripts are the videos' captions as pasted; the Kai-Fu Lee one is automatic captions, with errors kept.
+> - Transcripts are the videos' captions as pasted; the Kai-Fu Lee and book launch ones are automatic captions, with errors kept (names such as Torrens and the Vice Chancellor's are misheard there).
 
 ---
 
@@ -56,7 +56,21 @@ Kai-Fu Lee, AI researcher, former president of Google China and head of a ventur
 
 ## 4. The Fourth Industrial Revolution (Torrens University Australia, 2021)
 
-A book launch panel, about one hour, on what the fourth industrial revolution means for major Australian industries. Not summarised here: no transcript was saved.
+The launch of an edited book (Springer) on what the fourth industrial revolution means for eleven Australian industry sectors, with four of its editors, a contributing author and the Vice Chancellor. Transcript: [r2 transcript](r2_torrens-fourth-industrial-revolution-book-launch_transcript.md).
+
+**The big idea (Vice Chancellor).** The fourth industrial revolution, named by Klaus Schwab at the World Economic Forum, is the fusion of the physical, digital and biological worlds. Earlier revolutions automated physical power; this one automates knowledge. Big data leads to machine learning, which leads to AI. In this era a "knowledge skill" is a method, not facts: find what information is needed, analyse it, take it apart, rebuild it and apply it.
+
+| Sector (speaker) | What changes | Who is exposed |
+|---|---|---|
+| Retail (Nankervis) | Large retailers automate warehouses and stores; COVID made them take the risk | Low-skilled, part-time jobs; the loss of first work experience for students and parents. Gains at the top: software developers, process specialists, data engineers |
+| Higher education (Connell) | The online pivot mostly copied old teaching; next: blended learning, VR, learning analytics, automated repetitive marking | Educators, who need digital skills first. Ethics and privacy: webcams in exams, AI that screens or dismisses staff, which needs a human in the loop |
+| Local government (Burgess) | Sensors on traffic and water; routine clerical, accounting and billing work | Remote councils with little money or skilled staff. Councils answer to other tiers of government, not to a market |
+| Finance and insurance (Montague) | Analytics and staff performance tools; a bank cut thousands of jobs the day after a record profit (a case in the book) | Data entry, reception, call centres, and some business and systems analyst work |
+| Agriculture, construction, mining (Cameron) | Building information modelling and prefabrication; digital farming; a mining study of 52 occupations | Most mining jobs need upskilling and some will be redesigned or automated; small contractors must go digital to win work |
+
+- **Policy:** the panel argues that Australia invests far less than countries such as Singapore, which funded every working-age person to retrain, and that the digital economy strategy lacks ambition. A question on robodebt raised who is accountable when an automated system is wrong; one answer was that cyber security, like safety, is everyone's job.
+- **For graduates:** keep learning through short courses and micro-credentials; universities must plan and teach with industry, not for it.
+- **Link to my placement:** "automating knowledge" is what the written awards rules did: a judgement made by hand each year became a rule a script applies. The panel lists data engineers among the roles that grow, which matches the career path in A3. Connell's human in the loop is the same principle as Student360's: the screen shows evidence; people decide about students.
 
 ## 5. Google's principles of innovation (Google Cloud, 2020)
 

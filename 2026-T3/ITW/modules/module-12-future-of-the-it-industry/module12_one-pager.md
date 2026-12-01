@@ -29,6 +29,7 @@
 - 🔵 Data = power: more data, better predictions, bigger company.
 - 🔵 Two futures: cooperation and plenty, or cheap powerful weapons.
 - 🔴 **Mine:** more data helps only after its meaning is agreed (the markbook copy gap).
+- 🔵 4IR panel: this revolution **automates knowledge**; retail, clerical and call-centre work most exposed; data engineers grow.
 
 ## 🖤 Zone 3 - Google's principles
 1. 🔵 **Focus on the user** · bet on technical insights · test and iterate.
@@ -60,5 +61,5 @@
 
 ### This-week to-dos
 - [X] ✅ Read the readings (summaries in `module12_notes.md`)
-- [ ] 🕐 Watch the Fourth Industrial Revolution panel (about 1 hour)
+- [X] ✅ Watch the Fourth Industrial Revolution panel (summary in `module12_notes.md` §4)
 - [ ] 🔥 Activity 1: take the quiz, fill the draft, post, then give feedback on one post

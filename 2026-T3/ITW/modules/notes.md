@@ -941,6 +941,7 @@ Module 12 asks where IT is heading and warns that experts usually get it wrong. 
 - **Trends are not facts.** From the telephone to the iPhone, industry leaders misjudged what people would want, what was possible and how big markets would be (Pestov, 2017).
 - **AI displaces and amplifies.** Routine tasks, blue- and white-collar, go first; strategy, creativity and care get stronger with AI. Data is power, which favours the biggest companies, and the main risk is misuse, starting with autonomous weapons (Bloomberg Markets and Finance, 2021).
 - **Google's three principles:** focus on the user, give people freedom to innovate, and think 10x; many products began as pet projects with a sponsor (Google Cloud, 2020).
+- **The fourth industrial revolution automates knowledge,** not only physical power. Routine and low-skilled jobs are most exposed; data and software roles grow; the panel says Australian policy lags (Torrens University Australia, 2021).
 - **Entrepreneurship** is the activity: a quiz, then 200 words on whether the result fits.
 
 Notes: [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md) · one-pager: [module12_one-pager.md](module-12-future-of-the-it-industry/module12_one-pager.md).
@@ -970,7 +971,7 @@ From these popular quotations, we can see that even the experts can be wrong. Th
 #### 2. The Fourth Industrial Revolution
 - APA Reference: Torrens University Australia. (2021, November 12). *Together for Good/The Fourth Industrial Revolution book launch* [Video]. YouTube.
 
-> *Status: 🕐 To-Do: about 1 hour; no transcript saved*
+> *Status: ✅ Watched + Reviewed: [transcript](module-12-future-of-the-it-industry/r2_torrens-fourth-industrial-revolution-book-launch_transcript.md), summary in [module12_notes.md](module-12-future-of-the-it-industry/module12_notes.md)*
 
 #### 3. Google's Principles of Innovation
 - APA Reference: Google Cloud. (2020, August 18). *Google's principles of innovation: How we create, launch, and iterate* [Video]. YouTube.
