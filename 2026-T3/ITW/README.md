@@ -54,7 +54,7 @@ Dr Bushra Naeem (Term 3 2026). Contact details are available in the LMS. The pla
 - [X] Module 9 ✅ - The Role of Quality in IT Projects
 - [X] Module 10 ✅ - Reporting in Professional Practice
 - [X] Module 11 ✅ - Job Readiness Skills for IT Professionals
-- [ ] Module 12 🔥 - Future of the IT Industry
+- [X] Module 12 ✅ - Future of the IT Industry
 
 ## Assignments
 - [X] Assessment 1 - deadline 11/10/2026 ✅, **e-Journal: Introduction to Organisation and its Requirements**: 500 words +/- 10%, individual, 25%, SLOs `a)`, `b)`, submitted 08/10/2026, **85/100** (released 24/10/2026)

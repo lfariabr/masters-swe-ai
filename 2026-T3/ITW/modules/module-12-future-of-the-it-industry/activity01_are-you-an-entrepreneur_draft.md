@@ -1,6 +1,6 @@
 # Module 12 · Activity 1 - Are you an entrepreneur? (draft)
 
-**Status:** 🔥 ready to post. Quiz taken by Luis on 1 Dec 2026; result filled in. Edit to your voice, post, then give feedback on one peer's post. Target: 200 words.
+**Status:** ✅ posted to the Module 12 forum by Luis (1 Dec 2026), edited from this draft, with feedback on one peer's post. Target: 200 words.
 
 **Quiz:** Interact. (2022). *Do you have what it takes to start your own business?* https://www.tryinteract.com/quiz/do-you-have-what-it-takes-to-start-your-own-business/
 

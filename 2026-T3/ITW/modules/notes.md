@@ -985,7 +985,7 @@ From these popular quotations, we can see that even the experts can be wrong. Th
 
 Instead of finding jobs, nowadays there has been an increased interest in becoming an entrepreneur and we can see a lot of successful examples in the near future. This is a fun learning activity where you will take an online quiz on being an entrepreneur. After finishing the quiz, write a 200-word response on whether you agree with your results or not and post your answer in the Module 12 discussion forum. Pick at least one of your peers' posts and provide constructive feedback on their impression of their results.
 
-> *Status: 🔥 Draft: [activity01 draft](module-12-future-of-the-it-industry/activity01_are-you-an-entrepreneur_draft.md)*
+> *Status: ✅ Posted: [activity01 draft](module-12-future-of-the-it-industry/activity01_are-you-an-entrepreneur_draft.md)*
 
 ---
 

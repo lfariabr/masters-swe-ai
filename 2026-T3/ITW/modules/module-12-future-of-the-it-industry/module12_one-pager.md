@@ -62,4 +62,4 @@
 ### This-week to-dos
 - [X] ✅ Read the readings (summaries in `module12_notes.md`)
 - [X] ✅ Watch the Fourth Industrial Revolution panel (summary in `module12_notes.md` §4)
-- [ ] 🔥 Activity 1: take the quiz, fill the draft, post, then give feedback on one post
+- [X] ✅ Activity 1: quiz taken, posted, feedback given on one post

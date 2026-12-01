@@ -11,7 +11,7 @@
 | 3 | Watch & summarise: Kai-Fu Lee on the opportunities and risks of AI (Bloomberg, 2021) | ✅ |
 | 4 | Watch & summarise: The Fourth Industrial Revolution book launch (Torrens University Australia, 2021), about 1 hour | ✅ |
 | 5 | Watch & summarise: Google's principles of innovation (Google Cloud, 2020) | ✅ |
-| 6 | Activity 1: the entrepreneur quiz, a 200-word post, plus feedback on one peer's post | 🔥 draft; needs Luis's quiz result |
+| 6 | Activity 1: the entrepreneur quiz, a 200-word post, plus feedback on one peer's post | ✅ |
 
 > Source corrections against the module text, checked against the saved sources (1 Dec 2026):
 > - Introduction: the module quotes Bill Gates (1981) as "640KB **should** be enough". Pestov (2017) has "640KB **ought to** be enough". Gates has said he never said it, so it works as an example of a famous prediction, not as a verified quote.
