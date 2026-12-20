@@ -59,7 +59,7 @@ Dr Bushra Naeem (Term 3 2026). Contact details are available in the LMS. The pla
 ## Assignments
 - [X] Assessment 1 - deadline 11/10/2026 ✅, **e-Journal: Introduction to Organisation and its Requirements**: 500 words +/- 10%, individual, 25%, SLOs `a)`, `b)`, submitted 08/10/2026, **85/100** (released 24/10/2026)
 - [X] Assessment 2 - deadline 15/11/2026 ✅, **e-Journal: Industry Placement Interview and Project Synopsis**: 1000 words +/- 10%, individual, 35%, SLOs `a)`, `b)`, `c)`, `d)`, `e)`, submitted 12/11/2026, **87.4/100** (released 21/11/2026)
-- [X] Assessment 3 - deadline 02/12/2026 ✅, **e-Journal: Industry Placement Outcome and Reflection**: 3000 words +/- 10%, individual, 40%, SLOs `a)`, `b)`, `c)`, `d)`, `e)`, submitted 01/12/2026, grade pending
+- [X] Assessment 3 - deadline 02/12/2026 ✅, **e-Journal: Industry Placement Outcome and Reflection**: 3000 words +/- 10%, individual, 40%, SLOs `a)`, `b)`, `c)`, `d)`, `e)`, submitted 01/12/2026, **87.2/100** (released 18/12/2026)
 
 ## DataWrestler and Student360 Delivery Planning
 
@@ -69,6 +69,7 @@ Dr Bushra Naeem (Term 3 2026). Contact details are available in the LMS. The pla
 - [Assessment 1 review checklist](deidentified/a1-review-checklist.md): an unfilled guide to the brief's requirements.
 - [Assessment 1 review record](deidentified/a1-review-2026-10-01.md): the completed review, the fixes made and the final checks before submission on 8 Oct 2026.
 - [Assessment 2 review record](deidentified/a2-review-2026-11-12.md): the pre-submission check, how A2 answered the A1 feedback, and the submission on 12 Nov 2026.
+- [Assessment 3 result](deidentified/a3-result-2026-12-18.md): the grade, the facilitator's feedback and the weighted subject result (86.72).
 
 The working control journal, meeting handouts, evidence log and assessment drafts are held locally
 under ignored `notes/` and `_drafts/` directories. They are not part of the public checkout.
