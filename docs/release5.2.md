@@ -26,6 +26,6 @@ This minor release marks the completion of Term 3, 2026: **ITW601 Information Te
 - [x] Assessments 1-3 graded and recorded (#257 to #259).
 - [x] Root README marks ITW601 complete.
 - [x] Root version table marks `5.2.0` complete.
-- [ ] Tag `v5.2.0` created and pushed after the closure commit.
+- [x] Tag `v5.2.0` created and pushed after the closure commit.
 
-**Prepared changelog:** https://github.com/lfariabr/masters-swe-ai/compare/v5.0.0...master
+**Full Changelog:** https://github.com/lfariabr/masters-swe-ai/compare/v5.0.0...v5.2.0
